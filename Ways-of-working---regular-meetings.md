@@ -1,6 +1,4 @@
-# Regular meetings
-
-This section describes the regular meetings that take place to coordinate the development and design activities of the Monai workflow manager.
+This page describes the regular meetings that take place to coordinate the development and design activities of the Monai workflow manager.
 
 ### Sub-working group main meeting
 **Attendees:** all working group members  
@@ -14,7 +12,7 @@ This section describes the regular meetings that take place to coordinate the de
 
 ### Product demos
 **Attendees:** working group members and the wider Monai community  
-**Frequency:** as needed  
+**Frequency:** as needed 
 **Purpose:** showcase new functionality and releases to the wider community.
 
 
