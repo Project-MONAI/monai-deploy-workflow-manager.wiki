@@ -11,8 +11,8 @@ This page describes the regular meetings that take place to coordinate the devel
 **Purpose:** discuss implementation details and low level designs.
 
 ### Retrospectives
-**Attendees:** core development team
-**Frequency:** fortnightly
+**Attendees:** core development team  
+**Frequency:** fortnightly  
 **Purpose:** discuss team's ways of working, identify potential areas of improvement and refine processes.
 
 ### Product demos
