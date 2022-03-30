@@ -19,6 +19,9 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 ## End to End Tests
 * 
 
+## Manual Tests
+* 
+
 # Non Functional Testing
 ## Performance Tests
 ## Security Testing
