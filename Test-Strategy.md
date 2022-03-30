@@ -6,7 +6,7 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * The scope of testing is agreed between the development team through example mapping and amigos sessions.
 * Tests should be self documenting. BDD will be used for integation tests and name decorators for unit tests.
 * Any manual testing will be documented, evidence gathered and attached to the Repo for full visibility.
-* 
+* Test Automation is favoured over manual testing, with an automated regression suite built iteratively which runs on every PR.
 
 # Functional Testing
 ## Unit Tests
