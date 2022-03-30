@@ -10,9 +10,12 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 
 # Functional Testing
 ## Unit Tests
+* Use XUnit
 * 
+
 ## Integration Tests
 * 
+
 ## End to End Tests
 * 
 
