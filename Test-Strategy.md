@@ -19,7 +19,7 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * Use FluentAssertions
 * Use dockerized external dependencies such as MongoDB, RabbitMQ and MinIO
 * Local execution will be carried out by using a docker-compose file
-* Pipeline execution will use GitHub services to create external dependencies and services will be created using docker-compose.test file
+* Pipeline execution will use GitHub services to create external dependencies and MWM will be created using docker-compose.test file
 
 ## End to End Tests
 * 
