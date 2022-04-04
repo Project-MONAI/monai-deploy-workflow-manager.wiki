@@ -21,6 +21,8 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * Local execution will be carried out by using a docker-compose file
 * Pipeline execution will use GitHub services to create external dependencies and MWM will be created using docker-compose.test file
 
+![Integration Architecture drawio](https://user-images.githubusercontent.com/37874527/161525610-631f5aac-972a-4732-bd56-84ed6183e1e9.png)
+
 ## End to End Tests
 * 
 
