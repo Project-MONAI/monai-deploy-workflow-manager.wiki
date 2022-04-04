@@ -14,10 +14,11 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * Mock out external dependencies
 
 ## Integration Tests
-* Use NUnit 
-* Use Speclow BDD to make tests self documenting
-* Use FluentAssertions
-* Use dockerized external dependencies such as MongoDB, RabbitMQ and MinIO
+* NUnit is used as the TestRunner 
+* Test are written in Specflow BDD https://docs.specflow.org/projects/specflow/en/latest/
+* Assertions are done using FluentAssertions https://github.com/fluentassertions/fluentassertions
+* Full responses are asserted using Snapshooter.net https://github.com/SwissLife-OSS/snapshooter
+* Dockerized external dependencies for MWM, MongoDB, RabbitMQ and MinIO
 * Local execution will be carried out by using a docker-compose file
 * Pipeline execution will use GitHub services to create external dependencies and MWM will be created using docker-compose.test file
 
