@@ -26,7 +26,8 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 ![MWM_Integration_test-Page-1 drawio](https://user-images.githubusercontent.com/37874527/163408576-77be14cc-fb10-48d3-8db9-e25dabcbc682.png)
 
 ### Test Flow
-![MWM_Integration_test-Page-2 drawio (1)](https://user-images.githubusercontent.com/37874527/161581670-7289e6c1-8140-4b56-abf6-052af07c0d8b.png)
+![MWM_Integration_test-Page-2 drawio (2)](https://user-images.githubusercontent.com/37874527/163412945-18b0868d-f969-46e2-b84a-ae4b05988b70.png)
+
 
 ## End to End Tests
 * 
