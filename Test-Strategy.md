@@ -23,7 +23,7 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * Pipeline execution will use GitHub services to create external dependencies and MWM will be created using docker-compose.test file
 
 ### Architcture
-![Integration Architecture drawio](https://user-images.githubusercontent.com/37874527/161525610-631f5aac-972a-4732-bd56-84ed6183e1e9.png)
+![MWM_Integration_test-Page-1 drawio](https://user-images.githubusercontent.com/37874527/163408576-77be14cc-fb10-48d3-8db9-e25dabcbc682.png)
 
 ### Test Flow
 ![MWM_Integration_test-Page-2 drawio (1)](https://user-images.githubusercontent.com/37874527/161581670-7289e6c1-8140-4b56-abf6-052af07c0d8b.png)
