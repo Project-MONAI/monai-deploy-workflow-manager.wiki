@@ -22,19 +22,20 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * Local execution will be carried out by using a docker-compose file
 * Pipeline execution will use GitHub services to create external dependencies
 
-## Workflow Executor 
+### Workflow Executor 
 Integration Framework will:
 * Replicate MIG behaviour by sending WorkflowRequestEvents to Rabbit
 * Replicate TaskExecutor behaviour by sending TaskStatusEvents to Rabbit
 * Seed Mongo will Workflows and WorkflowInstances to give state
 
-### Architcture
+#### Architcture
 ![MWM_Integration_test-Page-1 drawio](https://user-images.githubusercontent.com/37874527/163408576-77be14cc-fb10-48d3-8db9-e25dabcbc682.png)
 
-### Test Flow
+#### Test Flow
 ![MWM_Integration_test-Page-2 drawio (2)](https://user-images.githubusercontent.com/37874527/163412945-18b0868d-f969-46e2-b84a-ae4b05988b70.png)
 
-## Task Executor
+### Task Executor
+
 ## End to End Tests
 * 
 
