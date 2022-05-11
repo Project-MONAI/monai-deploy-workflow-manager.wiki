@@ -17,10 +17,16 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 * NUnit is used as the TestRunner 
 * Test are written in Specflow BDD https://docs.specflow.org/projects/specflow/en/latest/
 * Assertions are done using FluentAssertions https://github.com/fluentassertions/fluentassertions
-* Full responses are asserted using Snapshooter.net https://github.com/SwissLife-OSS/snapshooter
-* Dockerized external dependencies for MWM, MongoDB, RabbitMQ and MinIO
+* Where possible dockerized external dependencies will be used and given state by the integration tests (MongoDB/RabbitMQ/MinIO)
+* Where using dockerized external dependencies is not possible these will be replaced by a test implementation (Argo) 
 * Local execution will be carried out by using a docker-compose file
-* Pipeline execution will use GitHub services to create external dependencies and MWM will be created using docker-compose.test file
+* Pipeline execution will use GitHub services to create external dependencies
+
+## Workflow Executor 
+Integration Framework will:
+* Replicate MIG behaviour by sending WorkflowRequestEvents to Rabbit
+* Replicate TaskExecutor behaviour by sending TaskStatusEvents to Rabbit
+* Seed Mongo will Workflows and WorkflowInstances to give state
 
 ### Architcture
 ![MWM_Integration_test-Page-1 drawio](https://user-images.githubusercontent.com/37874527/163408576-77be14cc-fb10-48d3-8db9-e25dabcbc682.png)
@@ -28,7 +34,7 @@ Quality Assurance will be implemented adhering to the Shift Left testing model. 
 ### Test Flow
 ![MWM_Integration_test-Page-2 drawio (2)](https://user-images.githubusercontent.com/37874527/163412945-18b0868d-f969-46e2-b84a-ae4b05988b70.png)
 
-
+## Task Executor
 ## End to End Tests
 * 
 
