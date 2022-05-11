@@ -29,10 +29,10 @@ Integration Framework will:
 * Seed Mongo will Workflows and WorkflowInstances to give state
 
 #### Architcture
-![MWM_Integration_test-Page-1 drawio](https://user-images.githubusercontent.com/37874527/163408576-77be14cc-fb10-48d3-8db9-e25dabcbc682.png)
+![MWM_Integration_test-Page-1 drawio (1)](https://user-images.githubusercontent.com/37874527/167859556-b827749b-6c52-490f-889e-dfc51f06c7c4.png)
 
 #### Test Flow
-![MWM_Integration_test-Page-2 drawio (2)](https://user-images.githubusercontent.com/37874527/163412945-18b0868d-f969-46e2-b84a-ae4b05988b70.png)
+![MWM_Integration_test-Page-2 drawio (3)](https://user-images.githubusercontent.com/37874527/167859842-a4ecfff1-1cc0-43a7-bc69-7746f3bcdd3c.png)
 
 ### Task Executor
 
